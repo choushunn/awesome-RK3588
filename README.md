@@ -39,6 +39,7 @@ RK3588 is Rockchip's flagship 8K SoC with quad Cortex-A76, quad Cortex-A55, and 
 *RK3588 supports edge LLM deployment with RKLLM*
 1. **Supported Models**: TinyLlama 1.1B (~10-15 tokens/sec), Qwen2 0.5B, Whisper
 2. **[RKLLM Toolkit ↗](https://github.com/airockchip/rknn-llm)** - Convert and deploy LLMs
+3. **[XChips RK3588 Benchmark ↗](https://xchips.org/chips/rk3588/)** - Verified RK3588 / RK3576 / RK1828 LLM tok/s benchmarks (Qwen3.5, Gemma 4 E2B) & calibrated Roofline comparisons ([GitHub](https://github.com/Shiyao-Huang/hardware-arena))
 
 ## Operating Systems
 1. **[Ubuntu Rockchip ↗](https://github.com/Joshua-Riek/ubuntu-rockchip)** - Ubuntu 22.04/24.04 LTS (recommended)
